@@ -13,4 +13,4 @@
 🌐 Or contact me on **Discord**: tenshi128bit<br />
 🎥 You can also reach out via [**YouTube**](https://www.youtube.com/@tenshi64), where I share videos showcasing some of my projects.
 
-[![My Skills](https://skillicons.dev/icons?i=js,cs,cpp,php,java,mysql,html,css,unity,blender,androidstudio,electron,dotnet&perline=20)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,cs,cpp,php,java,dart,mysql,html,css,unity,blender,androidstudio,electron,nodejs,dotnet&perline=22)](https://skillicons.dev)
